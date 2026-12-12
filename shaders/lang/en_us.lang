@@ -1,0 +1,171 @@
+#  The Stxry Shader - English
+
+option.STXRY_INFO=§6§lThe Stxry Shader
+value.STXRY_INFO.0=§7Ultra realism
+option.STXRY_INFO.comment=Physically based sky, volumetric clouds and god rays, real refractive water, soft colored shadows and a full cinematic post stack. §eOpen source: github.com/adamsrealm1/the-stxry-shader
+option.STXRY_VERSION=§7Version
+value.STXRY_VERSION.0=§fv1.0.0
+option.STXRY_VERSION.comment=If something looks wrong, check you are on the newest version from Modrinth before reporting it.
+
+profile=§lPreset
+profile.HIGH=§aHigh
+profile.ULTRA=§bUltra
+profile.INSANE=§cINSANE
+profile.MELTDOWN=§4§lMELTDOWN
+profile.comment.HIGH=Still gorgeous. Playable on mid-range GPUs (RTX 3060 / RX 6600 class).
+profile.comment.ULTRA=Default. Built for an RTX 5070 at 1440p.
+profile.comment.INSANE=8K shadow map, 512-block shadows, 96-step clouds, depth of field. An RTX 5070 will sweat.
+profile.comment.MELTDOWN=16K shadow map, 1024-block shadows, 384-step clouds, 512 samples of everything. For screenshots: expect single-digit FPS, and it may fail to load on GPUs with less than 16 GB of VRAM.
+
+screen.SHADOWS=Shadows
+screen.SHADOWS.comment=Shadow resolution, reach and softness.
+screen.LIGHTING=Lighting
+screen.LIGHTING.comment=Sun, moon, torches, glowing blocks and ambient occlusion.
+screen.SKY=Sky & Clouds
+screen.SKY.comment=Sunset Lock, the physical atmosphere, stars and volumetric clouds.
+screen.ATMOSPHERE=God Rays & Fog
+screen.ATMOSPHERE.comment=Light shafts through trees, clouds and windows, and distance haze.
+screen.WATER=Water & Reflections
+screen.WATER.comment=Waves, foam, rain ripples and screen-space reflections.
+screen.SURFACES=Surfaces (PBR)
+screen.SURFACES.comment=Normal and specular maps, generated or from a LabPBR resource pack.
+screen.WAVING=Wind
+screen.WAVING.comment=Plants and leaves moving in the wind.
+screen.POST=Camera & Post
+screen.POST.comment=Anti-aliasing, bloom, depth of field, exposure and color grading.
+
+# ---------------- Shadows ----------------
+option.shadowMapResolution=Shadow Resolution
+option.shadowMapResolution.comment=Sharpness of shadows. 16384 needs a lot of VRAM.
+option.shadowDistance=Shadow Distance
+option.shadowDistance.comment=How far away shadows (and god rays) are drawn, in blocks.
+option.SHADOW_DISTORT=Shadow Distortion
+option.SHADOW_DISTORT.comment=Puts more shadow detail close to you. Higher = sharper near, blurrier far.
+option.sunPathRotation=Sun Angle
+option.sunPathRotation.comment=Tilts the sun's path across the sky. Not used while Sunset Lock is on.
+option.PCSS_SAMPLES=Soft Shadow Samples
+option.PCSS_SAMPLES.comment=Smoothness of the soft shadow edges.
+option.BLOCKER_SAMPLES=Penumbra Search Samples
+option.BLOCKER_SAMPLES.comment=Accuracy of the contact-hardening: shadows are sharp at the base of objects and soften with distance.
+option.SUN_SIZE=Sun Size (shadow softness)
+option.SUN_SIZE.comment=A bigger sun gives softer shadows.
+option.COLORED_SHADOWS=Stained Glass Shadows
+option.COLORED_SHADOWS.comment=Light passing through stained glass takes on its color.
+option.SUBSURFACE_SCATTERING=Subsurface Scattering
+option.SUBSURFACE_SCATTERING.comment=Sunlight glowing through leaves, grass and plants.
+option.WATER_CAUSTICS=Water Caustics
+option.WATER_CAUSTICS.comment=The dancing patterns of light that waves focus onto the floor under water.
+option.CLOUD_SHADOWS=Cloud Shadows
+option.CLOUD_SHADOWS.comment=Clouds cast moving shadows and giant light shafts across the land.
+
+# ---------------- Lighting ----------------
+option.SUN_INTENSITY=Sun Brightness
+option.MOON_INTENSITY=Moon Brightness
+option.BLOCKLIGHT_STRENGTH=Torch Light
+option.BLOCKLIGHT_STRENGTH.comment=Brightness of light from torches, lanterns and other light blocks.
+option.EMISSION_STRENGTH=Emissive Glow
+option.EMISSION_STRENGTH.comment=How strongly lava, glowstone, sea lanterns and similar blocks glow.
+option.MIN_LIGHT=Cave Minimum Light
+option.MIN_LIGHT.comment=The darkest that unlit caves can get.
+option.ambientOcclusionLevel=Vanilla AO
+option.ambientOcclusionLevel.comment=Minecraft's own smooth-lighting shading in corners.
+option.SSAO_SAMPLES=SSAO Samples
+option.SSAO_SAMPLES.comment=Soft shading where surfaces meet. 0 turns it off.
+option.SSAO_RADIUS=SSAO Radius
+option.SSAO_STRENGTH=SSAO Strength
+
+# ---------------- Sky & Clouds ----------------
+option.LOCK_SUNSET=Sunset Lock
+option.LOCK_SUNSET.comment=Keeps the sun, sky, shadows and light at golden hour all the time. Visual only: the game clock keeps running and mobs still spawn at night.
+option.SUNSET_ELEVATION=Sun Height
+option.SUNSET_ELEVATION.comment=How high the locked sun sits above the horizon, in degrees. Lower = more orange and dramatic.
+option.SUNSET_AZIMUTH=Sun Direction
+option.SUNSET_AZIMUTH.comment=Swings the locked sun north or south of due west, in degrees.
+option.ATMOS_STEPS=Atmosphere Samples
+option.ATMOS_STEPS.comment=Accuracy of the physically based sky (Rayleigh, Mie and ozone).
+option.ATMOS_LIGHT_STEPS=Atmosphere Light Samples
+option.SUN_DISK_SIZE=Sun Disk Size
+option.STARS=Stars
+option.VOLUMETRIC_CLOUDS=Volumetric Clouds
+option.VOLUMETRIC_CLOUDS.comment=Real 3D clouds that light scatters through, replacing the vanilla ones.
+option.CLOUD_STEPS=Cloud Samples
+option.CLOUD_LIGHT_STEPS=Cloud Light Samples
+option.CLOUD_OCTAVES=Cloud Detail
+option.CLOUD_COVERAGE=Cloud Coverage
+option.CLOUD_COVERAGE.comment=How much of the sky is covered by clouds.
+option.CLOUD_DENSITY=Cloud Density
+option.CLOUD_HEIGHT=Cloud Altitude
+option.CLOUD_THICKNESS=Cloud Thickness
+option.CLOUD_SPEED=Cloud Speed
+option.REFLECT_CLOUDS=Clouds in Reflections
+option.REFLECT_CLOUDS.comment=Water, puddles and shiny blocks reflect the real clouds. Very cheap.
+
+# ---------------- God Rays & Fog ----------------
+option.VOLUMETRIC_LIGHT=God Rays
+option.VOLUMETRIC_LIGHT.comment=Beams of sunlight through trees, past buildings, out of caves and down from the clouds.
+option.VL_STEPS=God Ray Samples
+option.VL_STEPS.comment=Smoothness of the god rays.
+option.VL_STRENGTH=God Ray Strength
+option.VL_DENSITY=Air Density
+option.VL_DENSITY.comment=How hazy the air is. More haze = brighter, thicker beams.
+option.FOG_DENSITY=Fog Density
+
+# ---------------- Water & Reflections ----------------
+option.WATER_NORMALS=Wave Normals
+option.WATER_NORMALS.comment=Detailed wave lighting on the water surface.
+option.WATER_WAVE_OCTAVES=Wave Detail
+option.WATER_WAVE_HEIGHT=Wave Height
+option.WATER_WAVE_SPEED=Wave Speed
+option.WAVING_WATER=Moving Water Surface
+option.WAVING_WATER.comment=The water surface rises and falls with a rolling swell. Visual only.
+option.RAIN_RIPPLES=Rain Ripples
+option.RAIN_RIPPLES.comment=Rings spread out where raindrops land on open water.
+option.WATER_FOAM=Shoreline Foam
+option.WATER_FOAM.comment=Moving foam where water meets beaches and walls.
+option.WATER_CREST_GLOW=Wave Crest Glow
+option.WATER_CREST_GLOW.comment=Turquoise glow when a low sun shines through wave crests.
+option.SSR_STEPS=Reflection Samples
+option.SSR_REFINE=Reflection Refinement
+option.ROUGH_REFLECTIONS=Rough Reflections
+option.ROUGH_REFLECTIONS.comment=Blurry reflections on rougher surfaces instead of perfect mirrors.
+
+# ---------------- Surfaces ----------------
+option.NORMAL_MODE=Normal Maps
+option.NORMAL_MODE.comment=Auto-generated gives every block 3D surface depth. Use Resource pack with a LabPBR pack.
+value.NORMAL_MODE.0=Off
+value.NORMAL_MODE.1=Auto-generated
+value.NORMAL_MODE.2=Resource pack (LabPBR)
+option.AUTO_NORMAL_STRENGTH=Auto Normal Depth
+option.SPECULAR_MODE=Specular Maps
+option.SPECULAR_MODE.comment=Auto materials make metals, glass, ice and polished blocks shiny on their own.
+value.SPECULAR_MODE.0=Auto materials
+value.SPECULAR_MODE.1=Resource pack (LabPBR)
+option.RAIN_PUDDLES=Rain Puddles
+option.RAIN_PUDDLES.comment=Reflective puddles form on the ground when it rains.
+
+# ---------------- Wind ----------------
+option.WAVING_FOLIAGE=Waving Plants & Leaves
+option.WAVE_STRENGTH=Wind Strength
+option.WAVE_SPEED=Wind Speed
+
+# ---------------- Camera & Post ----------------
+option.TAA=Temporal Anti-Aliasing
+option.TAA.comment=Smooths jagged edges and noise. Keep it on: god rays and soft shadows rely on it.
+option.TAA_BLEND=TAA History Weight
+option.BLOOM=Bloom
+option.BLOOM_STRENGTH=Bloom Strength
+option.DOF=Depth of Field
+option.DOF.comment=Cinematic background blur that focuses on what you look at.
+option.DOF_SAMPLES=Bokeh Samples
+option.DOF_STRENGTH=Aperture
+option.TONEMAP=Tonemapper
+option.TONEMAP.comment=AgX keeps bright colors natural. ACES is punchier.
+value.TONEMAP.0=ACES
+value.TONEMAP.1=AgX
+option.AUTO_EXPOSURE=Auto Exposure
+option.AUTO_EXPOSURE.comment=Your eyes adjust when going between bright outdoors and dark caves.
+option.EXPOSURE_BIAS=Exposure
+option.SATURATION=Saturation
+option.CONTRAST=Contrast
+option.VIGNETTE=Vignette
+option.SHARPEN=Sharpen

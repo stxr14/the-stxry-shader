@@ -1,0 +1,4 @@
+#version 330 compatibility
+#define FRAGMENT_SHADER
+#define PROGRAM_WATER
+#include "/program/gbuffers_translucent.glsl"

@@ -1,29 +1,31 @@
 <!--
-  Modrinth listing kit for The Stxry Shader (a modpack).
+  Modrinth listing kit for The Stxry Shader (a shader pack).
   Everything between the "PAGE" markers is the project description: paste it into
   Modrinth -> project settings -> Description. The rest is for the other fields.
 
-  Name:        The Stxry Shader
-  URL slug:    the-stxry-shader
-  Type:        Modpack
-  Summary:     Ultra-realistic Minecraft in one click: Iris and Sodium with The Stxry Shader already switched on. Physically based sky, volumetric clouds and god rays, refractive water with rolling waves, and soft colored shadows.
-  Icon:        assets/icon.png
-  Loaders:     Fabric
-  Versions:    26.4
-  Categories:  Lightweight, Optimization
-  License:     MIT
-  Source:      https://github.com/stxr14/the-stxry-shader
-  Issues:      https://github.com/stxr14/the-stxry-shader/issues
-  Upload:      dist/The-Stxry-Shader-v1.0.0.mrpack (run `python build.py`), version number 1.0.0,
-               release channel Release, changelog = the v1.0.0 section of CHANGELOG.md
-  Gallery:     add a few in-game screenshots: a sunset over the ocean, god rays in a forest,
-               underwater looking up, and a rainy shoreline
+  Name:          The Stxry Shader
+  URL slug:      the-stxry-shader
+  Type:          Shader
+  Summary:       Ultra-realistic shaders for Iris: a physically based sky, volumetric clouds and god rays, refractive water with rolling waves, and soft colored shadows. Iris required, Sodium recommended.
+  Icon:          assets/icon.png
+  Loaders:       Iris
+  Versions:      26.4
+  Categories:    Realistic (style); Atmosphere, Bloom, Colored Lighting, Foliage, PBR, Reflections, Shadows (features); High (performance impact)
+  License:       MIT
+  Source:        https://github.com/stxr14/the-stxry-shader
+  Issues:        https://github.com/stxr14/the-stxry-shader/issues
+  Upload:        dist/The-Stxry-Shader-v1.0.0.zip (run `python build.py`), version number 1.0.0,
+                 release channel Release, changelog = the v1.0.0 section of CHANGELOG.md
+  Dependencies:  (on the version upload page, "Add dependency")
+                   Iris    -> Required
+                   Sodium  -> Optional   (shown to players as recommended)
+  Gallery:       the screenshots in gallery/ (god rays, shadows, trees, water)
 -->
 
 <!-- PAGE -->
 # 🌅 The Stxry Shader
 
-**Ultra realism for Minecraft, in one click.** Iris and Sodium with a physically based shader pack already switched on, built to push a modern GPU: a real atmosphere, volumetric clouds and god rays, refractive water with a rolling swell, and soft colored shadows.
+**Ultra realism for Minecraft.** A physically based shader pack for Iris, built to push a modern GPU: a real atmosphere, volumetric clouds and god rays, refractive water with a rolling swell, and soft colored shadows.
 
 ## ✨ Features
 
@@ -58,10 +60,11 @@
 Every setting has a tooltip in the menu.
 
 ## 📦 Install
-1. Install this modpack in the **Modrinth App** (or any launcher that imports `.mrpack` files).
-2. Press **Play**. Fabric, Sodium and Iris are set up and the shader is already on.
+**Requires [Iris](https://modrinth.com/mod/iris).** [Sodium](https://modrinth.com/mod/sodium) is recommended.
 
-To change presets or settings: **Options → Video Settings → Shader Packs → Shader Pack Settings**.
+1. Install **Iris** (and **Sodium**) for Minecraft 26.4.
+2. Drop the zip (don't unzip it) into your `shaderpacks` folder, or install it from the Modrinth App.
+3. Go to **Video Settings → Shader Packs**, select **The Stxry Shader** and apply.
 
 💡 Pairs beautifully with a 64x resource pack. LabPBR packs unlock the full material system.
 

@@ -1,6 +1,6 @@
 name: Release
 
-# Push a tag like v1.0.1 to build the modpack (.mrpack) and attach it to a GitHub release.
+# Push a tag like v1.0.1 to build the shader pack zip and attach it to a GitHub release.
 on:
   push:
     tags: ["v*"]
@@ -25,5 +25,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 \
-            && gh release upload "$GITHUB_REF_NAME" dist/*.mrpack --clobber \
-            || gh release create "$GITHUB_REF_NAME" dist/*.mrpack --title "The Stxry Shader $GITHUB_REF_NAME" --notes-file CHANGELOG.md
+            && gh release upload "$GITHUB_REF_NAME" dist/*.zip --clobber \
+            || gh release create "$GITHUB_REF_NAME" dist/*.zip --title "The Stxry Shader $GITHUB_REF_NAME" --notes-file CHANGELOG.md

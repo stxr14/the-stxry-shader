@@ -21,7 +21,7 @@
 - TAA, auto exposure, bloom, bokeh DOF, AgX and ACES tonemapping, and sharpening
 
 **Install**
-- Ships as a one-click Modrinth modpack (`.mrpack`): Fabric, Sodium and Iris with the shader already switched on
+- Shader pack for Iris on Minecraft 26.4 (Sodium recommended)
 
 **Presets**
 - High, Ultra (default), INSANE and MELTDOWN, with tooltips on every setting

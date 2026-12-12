@@ -2,7 +2,7 @@
 
 option.STXRY_INFO=§6§lThe Stxry Shader
 value.STXRY_INFO.0=§7Ultra realism
-option.STXRY_INFO.comment=Physically based sky, volumetric clouds and god rays, real refractive water, soft colored shadows and a full cinematic post stack. §eOpen source: github.com/adamsrealm1/the-stxry-shader
+option.STXRY_INFO.comment=Physically based sky, volumetric clouds and god rays, real refractive water, soft colored shadows and a full cinematic post stack. §eOpen source: github.com/stxr14/the-stxry-shader
 option.STXRY_VERSION=§7Version
 value.STXRY_VERSION.0=§fv1.0.0
 option.STXRY_VERSION.comment=If something looks wrong, check you are on the newest version from Modrinth before reporting it.

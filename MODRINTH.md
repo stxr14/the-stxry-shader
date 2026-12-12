@@ -12,8 +12,8 @@
   Versions:    26.4
   Categories:  Realistic (style); Atmosphere, Bloom, Colored Lighting, Foliage, PBR, Reflections, Shadows (features); High (performance impact)
   License:     MIT
-  Source:      https://github.com/adamsrealm1/the-stxry-shader
-  Issues:      https://github.com/adamsrealm1/the-stxry-shader/issues
+  Source:      https://github.com/stxr14/the-stxry-shader
+  Issues:      https://github.com/stxr14/the-stxry-shader/issues
   Upload:      dist/The-Stxry-Shader-v1.0.0.zip (run `python build.py`), version number 1.0.0, release channel Release,
                changelog = the v1.0.0 section of CHANGELOG.md
   Gallery:     add a few in-game screenshots: a sunset over the ocean, god rays in a forest,
@@ -69,5 +69,5 @@ Every setting has a tooltip in the menu.
 - Iris only: OptiFine is not supported.
 
 ## 💻 Open source
-MIT licensed on [GitHub](https://github.com/adamsrealm1/the-stxry-shader). Bug reports, ideas and pull requests are welcome.
+MIT licensed on [GitHub](https://github.com/stxr14/the-stxry-shader). Bug reports, ideas and pull requests are welcome.
 <!-- /PAGE -->

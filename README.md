@@ -2,8 +2,9 @@
 
 <h1 align="center">The Stxry Shader</h1>
 
-<p align="center"><b>Ultra realism for Minecraft Java.</b><br>
-A physically based shader pack for Iris: a real atmosphere, volumetric clouds and god rays,<br>
+<p align="center"><b>Ultra realism for Minecraft Java, in one click.</b><br>
+A Modrinth modpack: Iris and Sodium with a physically based shader already on.<br>
+A real atmosphere, volumetric clouds and god rays,<br>
 refractive water with a rolling swell, soft colored shadows and a cinematic camera.</p>
 
 <p align="center">
@@ -50,10 +51,9 @@ Every setting has a tooltip in the in-game menu.
 
 ## Install
 
-1. Install [Iris](https://modrinth.com/mod/iris) and [Sodium](https://modrinth.com/mod/sodium) for Minecraft 26.4.
-2. Download `The-Stxry-Shader-v*.zip` from [Modrinth](https://modrinth.com/shader/the-stxry-shader) or the [releases](../../releases) page. Don't unzip it.
-3. Put the zip in your `.minecraft/shaderpacks` folder. For a Modrinth App profile, that is the profile's `shaderpacks` folder.
-4. In game, open **Options → Video Settings → Shader Packs**, pick **The Stxry Shader** and press **Apply**.
+Download **`The-Stxry-Shader-v*.mrpack`** from [Modrinth](https://modrinth.com/modpack/the-stxry-shader) or the [releases](../../releases) page and open it in the Modrinth App, Prism Launcher or any launcher that imports `.mrpack` files. It sets up Minecraft 26.4 with Fabric, Sodium and Iris, with the shader already selected and switched on.
+
+Want it in an instance you already have? The shader pack is inside the `.mrpack` (it is a zip) at `overrides/shaderpacks/The-Stxry-Shader.zip`. Put that zip into your `shaderpacks` folder alongside Iris and Sodium.
 
 A 64x resource pack such as Faithful 64x looks great with it, and LabPBR packs unlock the full material system (set **Surfaces → Normal Maps / Specular Maps** to *Resource pack*).
 
@@ -69,7 +69,7 @@ A 64x resource pack such as Faithful 64x looks great with it, and LabPBR packs u
 python build.py
 ```
 
-This writes `dist/The-Stxry-Shader-v<VERSION>.zip`. To ship a release, bump `VERSION` and the version line in `shaders/lang/en_us.lang`, add a `CHANGELOG.md` entry, then push a `v<VERSION>` tag. GitHub Actions builds the zip and attaches it to the release.
+This writes `dist/The-Stxry-Shader-v<VERSION>.mrpack`, with the shader pack and an Iris config that switches it on inside. The modpack's Sodium and Iris versions are pinned in `modpack/modrinth.index.json`. To ship a release, bump `VERSION` and the version line in `shaders/lang/en_us.lang`, add a `CHANGELOG.md` entry, then push a `v<VERSION>` tag. GitHub Actions builds the `.mrpack` and attaches it to the release.
 
 ### Layout
 
@@ -83,6 +83,9 @@ shaders/
   deferred*.fsh         sky LUT, cloud shadows, clouds, cloud panorama, lighting
   composite*.fsh        water and reflections, god rays and fog, TAA, DOF, bloom
   final.fsh             tonemapping and grading
+modpack/
+  modrinth.index.json   modpack manifest: Minecraft, Fabric loader, Sodium and Iris
+  iris.properties       Iris config shipped with the modpack (shader on by default)
 ```
 
 ## Credits

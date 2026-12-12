@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "game": "minecraft",
+  "versionId": "{VERSION}",
+  "name": "The Stxry Shader",
+  "summary": "Ultra-realistic Minecraft in one click: Iris and Sodium with The Stxry Shader already switched on.",
+  "files": [
+    {
+      "path": "mods/sodium-fabric-0.9.4+mc26.4.jar",
+      "hashes": {
+        "sha1": "db5d21e783f2cf8d8beaaca2e4e41acf39368463",
+        "sha512": "e4dea8840af5397584f0b665b6acc551ce0170e41f47428b11f18755269203c7ab3133d89e171ea28af14dfdad279e328252246e7d1d137315e258df6cb3f391"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar"
+      ],
+      "fileSize": 2228088
+    },
+    {
+      "path": "mods/iris-fabric-1.12.4+mc26.4.jar",
+      "hashes": {
+        "sha1": "5f0fa6765538422f32fd03f8145f7fd99ea16c81",
+        "sha512": "fa6d570ea23344e18ae9411fa6d15a6bd5271dead1a246ea6a65160555b399d05da444d4ee44a3f2eb1a08af4f327e38c621c57247b296deda3ed36ff7619cae"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/YL57xq9U/versions/ZPKMScvh/iris-fabric-1.12.4%2Bmc26.4.jar"
+      ],
+      "fileSize": 3346045
+    }
+  ],
+  "dependencies": {
+    "minecraft": "26.4",
+    "fabric-loader": "0.20.1"
+  }
+}
